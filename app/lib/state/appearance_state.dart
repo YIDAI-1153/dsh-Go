@@ -29,7 +29,7 @@ class AppearanceSettings {
     this.source = AccentSource.preset,
     this.presetId = 'mist',
     this.customColor = defaultCustom,
-    this.themePackId,
+    this.themePackId = 'prism-tower',
     this.loaded = false,
   });
 
@@ -91,7 +91,7 @@ class AppearanceController extends Notifier<AppearanceSettings> {
         source: source,
         presetId: AppAccent.preset(prefs.getString(_presetKey)).id,
         customColor: prefs.getInt(_customKey) ?? AppearanceSettings.defaultCustom,
-        themePackId: prefs.getString(_themePackKey),
+        themePackId: prefs.getString(_themePackKey) ?? 'prism-tower',
         loaded: true,
       );
     } catch (_) {
