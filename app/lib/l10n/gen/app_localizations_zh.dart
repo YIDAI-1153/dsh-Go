@@ -19,10 +19,10 @@ class L10nZh extends L10n {
   String get a11yRestoreNeedsGrant => '需要授权';
 
   @override
-  String get a11yRestoreNotice => '开启后，在系统设置里关掉无障碍会被自动打开；要关闭手机操控，请在 DSH Go 里关。';
+  String get a11yRestoreNotice => '开启后，在系统设置里关掉无障碍会被自动打开；要关闭手机操控，请在 Prism 里关。';
 
   @override
-  String get a11yRestoreForceStop => '被强制停止后，重新打开 DSH Go 才能恢复。';
+  String get a11yRestoreForceStop => '被强制停止后，重新打开 Prism 才能恢复。';
 
   @override
   String get a11yRestoreGrant => '授权并开启';
@@ -58,7 +58,7 @@ class L10nZh extends L10n {
   String get a11yRestoreCopied => '授权命令已复制';
 
   @override
-  String get accessPickTitle => '想让 DSH Go 帮你做哪些事';
+  String get accessPickTitle => '想让 Prism 帮你做哪些事';
 
   @override
   String get accessPickMessage => '选好后逐项开启';
@@ -203,7 +203,7 @@ class L10nZh extends L10n {
   String get accessPopupTitle => '允许后台弹出界面';
 
   @override
-  String get accessPopupWhy => '手机操控做完能回到 DSH Go';
+  String get accessPopupWhy => '手机操控做完能回到 Prism';
 
   @override
   String accessVivoPopupPath(String app) {
@@ -1842,7 +1842,7 @@ class L10nZh extends L10n {
   String get agentBackendDsh => 'DSH';
 
   @override
-  String get agentBackendDshSubtitle => 'DSH Go 自带';
+  String get agentBackendDshSubtitle => 'Prism 自带';
 
   @override
   String get agentBackendDetecting => '正在检测这台主机上的 Agent…';
@@ -2299,11 +2299,11 @@ class L10nZh extends L10n {
   String get agentScanOffPathTag => '不在 PATH 中';
 
   @override
-  String get agentScanOffPathHint => '这个 CLI 在本机常见工具目录中找到，但不在当前终端的 PATH 中。DSH Go 可以直接调用它。';
+  String get agentScanOffPathHint => '这个 CLI 在本机常见工具目录中找到，但不在当前终端的 PATH 中。Prism 可以直接调用它。';
 
   @override
   String agentScanNeedsComponentHint(String name) {
-    return '已检测到本机 $name CLI，补装运行组件后即可在 DSH Go 中使用。';
+    return '已检测到本机 $name CLI，补装运行组件后即可在 Prism 中使用。';
   }
 
   @override
@@ -3264,7 +3264,7 @@ class L10nZh extends L10n {
   String get agentHostAutoUpdate => '自动更新';
 
   @override
-  String get agentHostAutoUpdateHint => '跟随 DSH Go，Agent 空闲时换上新版';
+  String get agentHostAutoUpdateHint => '跟随 Prism，Agent 空闲时换上新版';
 
   @override
   String get agentHostRemove => '从电脑上移除';
@@ -3328,7 +3328,7 @@ class L10nZh extends L10n {
   String get agentInventoryUpdateHost => '需要更新主机';
 
   @override
-  String get agentInventoryUpdateHostHint => '更新主机上的 DSH Go 后就能看到';
+  String get agentInventoryUpdateHostHint => '更新主机上的 Prism 后就能看到';
 
   @override
   String get agentInventoryFailed => '没读到';
@@ -3544,7 +3544,7 @@ class L10nZh extends L10n {
   String get agentSettingsUpdate => '更新';
 
   @override
-  String get agentSettingsUpdateHint => '这个版本太旧，更新到 DSH Go 适配的版本';
+  String get agentSettingsUpdateHint => '这个版本太旧，更新到 Prism 适配的版本';
 
   @override
   String get agentSettingsUpdating => '正在更新…';
@@ -3664,7 +3664,7 @@ class L10nZh extends L10n {
   String get agentApiKeysLoadFailed => '读不到保存的 Key';
 
   @override
-  String get agentApiKeysUnsupported => '这台主机还不支持 API Key，更新主机上的 DSH Go 后再试';
+  String get agentApiKeysUnsupported => '这台主机还不支持 API Key，更新主机上的 Prism 后再试';
 
   @override
   String get agentsTitle => 'Agent';
@@ -5167,7 +5167,7 @@ class L10nZh extends L10n {
   String get botsForumSubtitle => '提问、分享、找同好';
 
   @override
-  String get botsProjectHome => 'DSH Go 项目主页';
+  String get botsProjectHome => 'Prism 项目主页';
 
   @override
   String get botsOpenSource => '开源项目';
@@ -5357,10 +5357,10 @@ class L10nZh extends L10n {
   String get botsPetSettings => '宠物设置';
 
   @override
-  String get botsPetDeepy => 'Deepy 小鲸鱼';
+  String get botsPetPrism => 'Prism 小棱镜';
 
   @override
-  String get botsPetWhaleGirl => '鲸娘';
+  String get botsPetWhaleGirl => '棱镜';
 
   @override
   String get botsPetPinkFish => '小粉鱼';
@@ -7962,7 +7962,7 @@ class L10nZh extends L10n {
   String get companionAssistantChoose => '选择默认数字助理';
 
   @override
-  String get companionAssistantChooseHint => '在系统设置里把「DSH Go 小屋伙伴」设为默认助理，就能用手势或按键随时叫她。';
+  String get companionAssistantChooseHint => '在系统设置里把「Prism 小屋伙伴」设为默认助理，就能用手势或按键随时叫她。';
 
   @override
   String get companionAssistantSelected => '她已经是默认助理了，点这里可以换回别的。';
@@ -8162,7 +8162,7 @@ class L10nZh extends L10n {
   String get companionGreetEasterEgg => '刚才听见你在关于页敲了十下门……找到藏起来的船票啦？';
 
   @override
-  String get companionGreetStargazer => '哇，看到你给 DSH Go 点亮的那颗星星啦！有你在前面打光，深海一点都不黑了。';
+  String get companionGreetStargazer => '哇，看到你给 Prism 点亮的那颗星星啦！有你在前面打光，深海一点都不黑了。';
 
   @override
   String companionGreetWorkshopLikes(int total) {
@@ -10342,7 +10342,7 @@ class L10nZh extends L10n {
   String get companionNoticesHint => '你选的 App 来了通知，她看一眼，值得说的才开口';
 
   @override
-  String get companionNoticesNeedsAccess => '还差一步：允许 DSH Go 读取通知';
+  String get companionNoticesNeedsAccess => '还差一步：允许 Prism 读取通知';
 
   @override
   String get companionNoticesAllow => '去授权';
@@ -10759,13 +10759,13 @@ class L10nZh extends L10n {
   String get computerSectionTitle => '电脑';
 
   @override
-  String get computerSectionFooter => '装有 DSH Go 桌面版的电脑，扫它的配对二维码即可，不需要账号和 SSH。';
+  String get computerSectionFooter => '装有 Prism 桌面版的电脑，扫它的配对二维码即可，不需要账号和 SSH。';
 
   @override
   String get computerPairEntry => '扫码配对电脑';
 
   @override
-  String get computerPairSubtitle => '扫描电脑上 DSH Go 显示的二维码，或粘贴它的配对链接';
+  String get computerPairSubtitle => '扫描电脑上 Prism 显示的二维码，或粘贴它的配对链接';
 
   @override
   String get computerPairAddress => '地址';
@@ -10892,7 +10892,7 @@ class L10nZh extends L10n {
   String get desktopPairTitle => '连接手机';
 
   @override
-  String get desktopPairHint => '用手机版 DSH Go 扫一扫';
+  String get desktopPairHint => '用手机版 Prism 扫一扫';
 
   @override
   String desktopPairExpires(String time) {
@@ -10985,7 +10985,7 @@ class L10nZh extends L10n {
   String get desktopNeedsPart => '还差一个运行组件';
 
   @override
-  String get desktopWelcome => '欢迎使用 DSH Go';
+  String get desktopWelcome => '欢迎使用 Prism';
 
   @override
   String get desktopWelcomeText => '先看看这台电脑上有什么，再连上手机';
@@ -11088,7 +11088,7 @@ class L10nZh extends L10n {
   String get desktopFirewallMissingTitle => '允许局域网访问';
 
   @override
-  String get desktopFirewallMissingBody => '要让同一个 Wi-Fi 里的手机找到这台电脑，Windows 需要允许 DSH Go 主机接入专用网络，要你确认一次。';
+  String get desktopFirewallMissingBody => '要让同一个 Wi-Fi 里的手机找到这台电脑，Windows 需要允许 Prism 主机接入专用网络，要你确认一次。';
 
   @override
   String get desktopFirewallMissingAction => '允许通过防火墙';
@@ -11198,7 +11198,7 @@ class L10nZh extends L10n {
   String get desktopPhoneStepsTitle => '三步完成配对';
 
   @override
-  String get desktopPhoneStep1 => '打开手机端 DSH Go，进入「设备」页';
+  String get desktopPhoneStep1 => '打开手机端 Prism，进入「设备」页';
 
   @override
   String get desktopPhoneStep2 => '点右上角扫码，对准左侧二维码';
@@ -11250,7 +11250,7 @@ class L10nZh extends L10n {
   String get desktopWindowTraySoftwareRender => '使用软件渲染重启';
 
   @override
-  String get desktopWindowTrayTip => 'DSH Go';
+  String get desktopWindowTrayTip => 'Prism';
 
   @override
   String get desktopWindowTrayCheckUpdate => '检查更新';
@@ -11530,7 +11530,7 @@ class L10nZh extends L10n {
   String get engineAccountFinishInBrowser => '在浏览器中完成登录';
 
   @override
-  String get engineAccountReturnToDsh => '登录完成后回到 DSH Go';
+  String get engineAccountReturnToDsh => '登录完成后回到 Prism';
 
   @override
   String get engineAccountFinishingSignIn => '正在完成登录';
@@ -14021,11 +14021,11 @@ class L10nZh extends L10n {
   String get fileSharingBannerExitOnly => '仅关闭维护模式';
 
   @override
-  String get fileSharingMountGuideTitle => '如何挂载 DSH Go 目录';
+  String get fileSharingMountGuideTitle => '如何挂载 Prism 目录';
 
   @override
   String get fileSharingMountGuideBody =>
-      '当前系统未提供原生文件选择器入口（常见于部分国产定制系统），请使用支持 SAF 的外部文件管理器手动挂载：\n\n1. 打开 MT 管理器或 Material Files\n2. 在侧边栏选择「添加本地存储」/「存储访问框架」\n3. 在列表中选择「DSH Go」对应的工作区或根目录完成授权\n\n提示：电脑通过 USB（MTP）连接手机时不会显示此目录；关闭上方开关后会立即断开旧书签权限。';
+      '当前系统未提供原生文件选择器入口（常见于部分国产定制系统），请使用支持 SAF 的外部文件管理器手动挂载：\n\n1. 打开 MT 管理器或 Material Files\n2. 在侧边栏选择「添加本地存储」/「存储访问框架」\n3. 在列表中选择「Prism」对应的工作区或根目录完成授权\n\n提示：电脑通过 USB（MTP）连接手机时不会显示此目录；关闭上方开关后会立即断开旧书签权限。';
 
   @override
   String get fileSharingMountGuideEnableFirst => '请先开启「开放工作区共享」或「Ubuntu 根目录（维护模式）」，再前往外部文件管理器挂载。';
@@ -14129,7 +14129,7 @@ class L10nZh extends L10n {
   String get harmonyPageUnavailable => '这个版本没有这个页面';
 
   @override
-  String get harmonyNotificationSettingsFailed => '没能打开系统设置。到「设置 → 通知和状态栏 → DSH Go」里开启';
+  String get harmonyNotificationSettingsFailed => '没能打开系统设置。到「设置 → 通知和状态栏 → Prism」里开启';
 
   @override
   String get harmonySearchUnavailable => '这个版本没有这项功能';
@@ -14262,7 +14262,7 @@ class L10nZh extends L10n {
   String get harmonyLiveBlockedTitle => '系统没有允许进度通知';
 
   @override
-  String get harmonyLiveBlockedText => '在系统设置里为 DSH Go 打开通知';
+  String get harmonyLiveBlockedText => '在系统设置里为 Prism 打开通知';
 
   @override
   String get harmonyAlertsOffTitle => '提醒通知已关闭';
@@ -14331,7 +14331,7 @@ class L10nZh extends L10n {
   String get harmonyKwAccent => '颜色,主题色,强调色';
 
   @override
-  String get harmonyKwPets => '宠物,小鲸,桌宠,鲸鱼';
+  String get harmonyKwPets => '宠物,小棱镜,桌宠,棱镜';
 
   @override
   String get harmonyKwVoice => '语音识别,麦克风,听写,说话,语音';
@@ -15299,7 +15299,7 @@ class L10nZh extends L10n {
   String get hubSettingsStorageAllow => '允许读写';
 
   @override
-  String get hubSettingsStorageDenied => '没有拿到存储权限。到系统设置里给 DSH Go 开启「所有文件访问」后再试';
+  String get hubSettingsStorageDenied => '没有拿到存储权限。到系统设置里给 Prism 开启「所有文件访问」后再试';
 
   @override
   String get hubSettingsRestartRequired => '重启引擎后生效';
@@ -15660,10 +15660,10 @@ class L10nZh extends L10n {
   String get hubTableTintNoneHint => '只剩网格线，最轻';
 
   @override
-  String get hubAbout => '关于 DSH Go';
+  String get hubAbout => '关于 Prism';
 
   @override
-  String get hubAboutAuthor => 'DSH Go 原作者';
+  String get hubAboutAuthor => 'Prism 原作者';
 
   @override
   String get hubAboutWebsite => '个人网站';
@@ -15758,7 +15758,7 @@ class L10nZh extends L10n {
   String get easterEggTicketTitle => '你敲开了烟囱底下的暗门';
 
   @override
-  String get easterEggTicketBody => '谢谢你一路点到这里。DSH Go 是一条在手机里自己游起来的小飞鱼，愿它陪你把奇思妙想都变成现实。';
+  String get easterEggTicketBody => '谢谢你一路点到这里。Prism 是一条在手机里自己游起来的小飞鱼，愿它陪你把奇思妙想都变成现实。';
 
   @override
   String get easterEggTicketFirstEcho => '相逢日';
@@ -15834,7 +15834,7 @@ class L10nZh extends L10n {
 
   @override
   String stargazerBadgeDesc(String login) {
-    return '在 GitHub 为 DSH Go 点亮星光 · 已镌刻 @$login';
+    return '在 GitHub 为 Prism 点亮星光 · 已镌刻 @$login';
   }
 
   @override
@@ -15928,18 +15928,18 @@ class L10nZh extends L10n {
   String get stargazerSwitchAccount => '切换 GitHub 账号';
 
   @override
-  String get whaleIslandTitle => '鲸屿 · 3D 盒庭';
+  String get whaleIslandTitle => '棱镜庭院 · 3D 盒庭';
 
   @override
   String whaleIslandNumberedTitle(int serialNo) {
-    return '第 $serialNo 号鲸屿';
+    return '第 $serialNo 号棱镜庭院';
   }
 
   @override
-  String get whaleIslandCardLitPendingSubtitle => '暖灯已亮 · 同步领取你的全球鲸屿编号';
+  String get whaleIslandCardLitPendingSubtitle => '暖灯已亮 · 同步领取你的全球棱镜庭院编号';
 
   @override
-  String get whaleIslandOneTapStarCta => '一键前往点 Star，领取我的专属鲸屿';
+  String get whaleIslandOneTapStarCta => '一键前往点 Star，领取我的专属棱镜庭院';
 
   @override
   String whaleIslandVerifyNowSignedIn(String login) {
@@ -15973,35 +15973,35 @@ class L10nZh extends L10n {
   String get whaleIslandCamOverview => '全览';
 
   @override
-  String get whaleIslandCamWhale => '小鲸鱼';
+  String get whaleIslandCamWhale => '小棱镜';
 
   @override
   String get whaleIslandCamPlaque => '铭牌';
 
   @override
-  String get whaleIslandSyncNumber => '同步鲸屿编号';
+  String get whaleIslandSyncNumber => '同步棱镜庭院编号';
 
   @override
-  String get whaleIslandSyncingNumber => '正在领取全球鲸屿编号…';
+  String get whaleIslandSyncingNumber => '正在领取全球棱镜庭院编号…';
 
   @override
-  String get whaleIslandClaimSyncError => 'Star 已核验成功！鲸屿发号服务暂时未连上，可随时轻点「同步鲸屿编号」补领全球顺号。';
+  String get whaleIslandClaimSyncError => 'Star 已核验成功！棱镜庭院发号服务暂时未连上，可随时轻点「同步棱镜庭院编号」补领全球顺号。';
 
   @override
-  String get whaleIslandClaimUnauthorized => 'GitHub 登录态已失效，请重新连接后同步鲸屿编号。';
+  String get whaleIslandClaimUnauthorized => 'GitHub 登录态已失效，请重新连接后同步棱镜庭院编号。';
 
   @override
-  String get whaleIslandStageLoading => '正在点亮 3D 鲸屿暖灯…';
+  String get whaleIslandStageLoading => '正在点亮 3D 棱镜庭院暖灯…';
 
   @override
-  String get whaleIslandStageUnavailable => '3D 鲸屿引擎暂时无法加载，可稍后重试。';
+  String get whaleIslandStageUnavailable => '3D 棱镜庭院引擎暂时无法加载，可稍后重试。';
 
   @override
   String get whaleIslandZeroScopeNote => '零仓库写权限 · 仅核验公开点星状态';
 
   @override
   String whaleIslandUnlockCelebration(int serialNo) {
-    return '欢迎回家，第 $serialNo 号鲸屿的主人';
+    return '欢迎回家，第 $serialNo 号棱镜庭院的主人';
   }
 
   @override
@@ -16010,7 +16010,7 @@ class L10nZh extends L10n {
   }
 
   @override
-  String get whaleIslandSettingsEntryTitle => '鲸屿 · 专属 3D 小屋';
+  String get whaleIslandSettingsEntryTitle => '棱镜庭院 · 专属 3D 小屋';
 
   @override
   String get whaleIslandSettingsEntryUnlit => '点 Star 领取专属编号';
@@ -16020,7 +16020,7 @@ class L10nZh extends L10n {
 
   @override
   String whaleIslandSettingsEntryLit(int serial) {
-    return '第 $serial 号鲸屿 · 进入 360° 盒庭';
+    return '第 $serial 号棱镜庭院 · 进入 360° 盒庭';
   }
 
   @override
@@ -16036,7 +16036,7 @@ class L10nZh extends L10n {
   String get whaleIslandPosterBtn => '卡片';
 
   @override
-  String get whaleIslandPosterTitle => '鲸屿卡片';
+  String get whaleIslandPosterTitle => '棱镜庭院卡片';
 
   @override
   String get whaleIslandPosterSave => '保存到相册';
@@ -16054,7 +16054,7 @@ class L10nZh extends L10n {
   String get whaleIslandPosterUnlitHint => '点亮 Star，领取你的编号';
 
   @override
-  String get whaleIslandCardUnnumbered => '鲸屿 · 待编号';
+  String get whaleIslandCardUnnumbered => '棱镜庭院 · 待编号';
 
   @override
   String get whaleIslandCardPalette => '卡片配色';
@@ -16081,7 +16081,7 @@ class L10nZh extends L10n {
   String get iosSaveToFiles => '存到「文件」';
 
   @override
-  String get iosFilesFolderHint => '文件 App 的 DSH Go 文件夹';
+  String get iosFilesFolderHint => '文件 App 的 Prism 文件夹';
 
   @override
   String get iosSavingToFiles => '正在存到「文件」…';
@@ -16093,7 +16093,7 @@ class L10nZh extends L10n {
   String get iosEnableBanners => '横幅不弹时，到系统设置打开「横幅」';
 
   @override
-  String get iosNotificationSettingsFailed => '没能打开系统设置。到「设置 → DSH Go → 通知」里开启';
+  String get iosNotificationSettingsFailed => '没能打开系统设置。到「设置 → Prism → 通知」里开启';
 
   @override
   String get iosRemoteAlertsRequirement => '远程主机提醒需保持 App 在前台，切到后台片刻后会被系统挂起；本机任务可借助后台保活继续运行';
@@ -16566,7 +16566,7 @@ class L10nZh extends L10n {
   String get iconShortcutAdd => '添加到桌面';
 
   @override
-  String get iconShortcutNote => '系统不允许把桌面图标换成任意图片，这里会另放一个打开 DSH Go 的快捷方式；部分桌面会在它的角上加一个小标';
+  String get iconShortcutNote => '系统不允许把桌面图标换成任意图片，这里会另放一个打开 Prism 的快捷方式；部分桌面会在它的角上加一个小标';
 
   @override
   String get iconShortcutAdded => '已添加到桌面';
@@ -16575,7 +16575,7 @@ class L10nZh extends L10n {
   String get iconShortcutConfirm => '在弹出的窗口里确认';
 
   @override
-  String get iconShortcutNoDialog => '没有弹窗？在系统设置里允许 DSH Go 创建桌面快捷方式';
+  String get iconShortcutNoDialog => '没有弹窗？在系统设置里允许 Prism 创建桌面快捷方式';
 
   @override
   String get iconShortcutSettings => '去设置';
@@ -16834,19 +16834,19 @@ class L10nZh extends L10n {
   String get liveBlockedTitle => '实时活动权限未开';
 
   @override
-  String get liveBlockedText => '请到系统设置为 DSH Go 开启「实时活动」（部分机型叫「流体云」）。';
+  String get liveBlockedText => '请到系统设置为 Prism 开启「实时活动」（部分机型叫「流体云」）。';
 
   @override
-  String get liveBlockedTextXiaomi => '请在系统设置为 DSH Go 开启「实时活动」或「焦点通知」（超级岛）。';
+  String get liveBlockedTextXiaomi => '请在系统设置为 Prism 开启「实时活动」或「焦点通知」（超级岛）。';
 
   @override
-  String get liveBlockedTextOppo => '请在系统设置为 DSH Go 开启「流体云」（实时活动）。';
+  String get liveBlockedTextOppo => '请在系统设置为 Prism 开启「流体云」（实时活动）。';
 
   @override
-  String get liveBlockedTextHonor => '请在系统设置为 DSH Go 开启「灵动胶囊」（实时活动）。';
+  String get liveBlockedTextHonor => '请在系统设置为 Prism 开启「灵动胶囊」（实时活动）。';
 
   @override
-  String get liveBlockedTextSamsung => '请在系统设置为 DSH Go 开启「实时通知」（Now Bar）。';
+  String get liveBlockedTextSamsung => '请在系统设置为 Prism 开启「实时通知」（Now Bar）。';
 
   @override
   String get liveChannelBlockedTitle => '实时活动通知渠道已关闭或静默';
@@ -16858,7 +16858,7 @@ class L10nZh extends L10n {
   String get liveFocusBlockedTitle => 'HyperOS 焦点通知未开启';
 
   @override
-  String get liveFocusBlockedText => '请在系统通知设置为 DSH Go 开启「焦点通知」或「超级岛」权限。';
+  String get liveFocusBlockedText => '请在系统通知设置为 Prism 开启「焦点通知」或「超级岛」权限。';
 
   @override
   String get liveDiagBackendAndroid16 => 'Android 16 Live Updates';
@@ -16903,7 +16903,7 @@ class L10nZh extends L10n {
   String get liveIosUnsupported => '需要 iOS 16.2 或更高版本';
 
   @override
-  String get liveIosBlockedText => '在「设置」→「DSH Go」里打开「实时活动」';
+  String get liveIosBlockedText => '在「设置」→「Prism」里打开「实时活动」';
 
   @override
   String get localeTitle => '语言';
@@ -17066,7 +17066,7 @@ class L10nZh extends L10n {
 
   @override
   String get marketDisclaimerBody =>
-      '第三方插件由各自的开发者提交和维护。收录、上架或通过自动检查不代表 DSH Go 官方推荐，也不保证插件的安全性、隐私保护或兼容性。插件内的外部链接、推广及付费服务不是 DSH Go 官方服务。\n\n插件可能联网、加载远程内容，或在其运行权限范围内读取、修改或传输数据。安装或更新前，请核对开发者、插件来源、所需权限和隐私说明。不要向不可信的插件提供密码、API 密钥或其他敏感信息，也不要通过不明链接登录或付款。\n\n第三方开发者依法对其插件及服务承担相应责任。本声明不限制用户依法享有的权利，也不免除 DSH Go 依法应承担的责任。发现异常时，请停用插件并通过项目反馈渠道提交插件名称、版本和问题描述。请勿附带密钥或未脱敏的日志。';
+      '第三方插件由各自的开发者提交和维护。收录、上架或通过自动检查不代表 Prism 官方推荐，也不保证插件的安全性、隐私保护或兼容性。插件内的外部链接、推广及付费服务不是 Prism 官方服务。\n\n插件可能联网、加载远程内容，或在其运行权限范围内读取、修改或传输数据。安装或更新前，请核对开发者、插件来源、所需权限和隐私说明。不要向不可信的插件提供密码、API 密钥或其他敏感信息，也不要通过不明链接登录或付款。\n\n第三方开发者依法对其插件及服务承担相应责任。本声明不限制用户依法享有的权利，也不免除 Prism 依法应承担的责任。发现异常时，请停用插件并通过项目反馈渠道提交插件名称、版本和问题描述。请勿附带密钥或未脱敏的日志。';
 
   @override
   String get marketDisclaimerLeave => '暂不进入';
@@ -17078,7 +17078,7 @@ class L10nZh extends L10n {
   String get marketSectionOfficial => '官方';
 
   @override
-  String get marketSectionAdapted => '适配 DSH Go';
+  String get marketSectionAdapted => '适配 Prism';
 
   @override
   String get marketSectionAll => '全部';
@@ -17096,7 +17096,7 @@ class L10nZh extends L10n {
   String get marketTierOfficial => '官方';
 
   @override
-  String get marketTierAdapted => '适配 DSH Go';
+  String get marketTierAdapted => '适配 Prism';
 
   @override
   String get marketRiskMedium => '中风险';
@@ -17141,10 +17141,10 @@ class L10nZh extends L10n {
   String get marketFlagObfuscatedBody => '有压缩或混淆过的大文件，看不出它做什么';
 
   @override
-  String get marketFlagNotAdapted => '未适配 DSH Go';
+  String get marketFlagNotAdapted => '未适配 Prism';
 
   @override
-  String get marketFlagNotAdaptedBody => '没有声明 DSH Go 原生协议，在 App 里没有原生界面';
+  String get marketFlagNotAdaptedBody => '没有声明 Prism 原生协议，在 App 里没有原生界面';
 
   @override
   String get marketFlagOtherBody => '自动检查报告的其他特征';
@@ -17180,11 +17180,11 @@ class L10nZh extends L10n {
   String get marketPinnedVersion => '锁定版本';
 
   @override
-  String get marketRequiresApp => '需要 DSH Go';
+  String get marketRequiresApp => '需要 Prism';
 
   @override
   String marketNeedsApp(String version) {
-    return '需要 DSH Go $version 或更高版本';
+    return '需要 Prism $version 或更高版本';
   }
 
   @override
@@ -17238,7 +17238,7 @@ class L10nZh extends L10n {
   }
 
   @override
-  String get marketViewOfficial => 'DSH Go 市场';
+  String get marketViewOfficial => 'Prism 市场';
 
   @override
   String get marketViewCommunity => '社区目录';
@@ -17262,10 +17262,10 @@ class L10nZh extends L10n {
   String get marketSwitchSource => '切换数据源';
 
   @override
-  String get marketSourceNotePro => '第三方社区目录由 Bruce Van 以 MIT 协议维护，非 DSH Go 官方服务，收录不代表安全审查。';
+  String get marketSourceNotePro => '第三方社区目录由 Bruce Van 以 MIT 协议维护，非 Prism 官方服务，收录不代表安全审查。';
 
   @override
-  String get marketSourceNoteDshfind => '第三方社区目录来自 dshfind，非 DSH Go 官方服务，收录不代表安全审查。';
+  String get marketSourceNoteDshfind => '第三方社区目录来自 dshfind，非 Prism 官方服务，收录不代表安全审查。';
 
   @override
   String get marketOfficialEmpty => '官方目录暂时没有插件';
@@ -18869,7 +18869,7 @@ class L10nZh extends L10n {
   String get phoneDndEnabled => '不打扰模式已启用';
 
   @override
-  String get phoneDndShizukuPermissionFailed => '未获授权，请在 Shizuku「应用管理」里允许 DSH Go';
+  String get phoneDndShizukuPermissionFailed => '未获授权，请在 Shizuku「应用管理」里允许 Prism';
 
   @override
   String get phoneDndPairedConnect => '配对成功，点「连接」';
@@ -18974,7 +18974,7 @@ class L10nZh extends L10n {
   String get phoneDndRootConnected => 'root 已连上。断开后需回这里重选；若在「更多设置」开启「保持 root 通道」，断开时会自动重新申请。';
 
   @override
-  String get phoneDndRootConnectedKept => 'root 已连上，断开后 DSH Go 会自动重新申请。';
+  String get phoneDndRootConnectedKept => 'root 已连上，断开后 Prism 会自动重新申请。';
 
   @override
   String get phoneDndRootRetry => '重新申请 root 授权';
@@ -18989,10 +18989,10 @@ class L10nZh extends L10n {
   String get phoneDndStartShizuku => '打开 Shizuku，连着 Wi‑Fi 按「通过无线调试启动」走一遍，回来后会自动刷新。';
 
   @override
-  String get phoneDndGrantShizukuHint => 'Shizuku 已在运行，还要给 DSH Go 授权。';
+  String get phoneDndGrantShizukuHint => 'Shizuku 已在运行，还要给 Prism 授权。';
 
   @override
-  String get phoneDndGrantShizuku => '授权给 DSH Go';
+  String get phoneDndGrantShizuku => '授权给 Prism';
 
   @override
   String get phoneDndShizukuAllSet => 'Shizuku 已启动并授权，接下来连接后台屏。';
@@ -19004,7 +19004,7 @@ class L10nZh extends L10n {
   String get phoneDndShizukuRunning => 'Shizuku 正在运行';
 
   @override
-  String get phoneDndShizukuGranted => '已授权给 DSH Go';
+  String get phoneDndShizukuGranted => '已授权给 Prism';
 
   @override
   String get phoneDndShizukuCompatibility => '这版 Android 与官方版 Shizuku 存在兼容问题。';
@@ -19112,7 +19112,7 @@ class L10nZh extends L10n {
   String get phoneOpenAccessibilityFailed => '打不开系统设置，请到「设置 → 无障碍」里找到 DSH';
 
   @override
-  String get phoneOpenAppInfoFailed => '打不开应用信息，请到「设置 → 应用」里找到 DSH Go';
+  String get phoneOpenAppInfoFailed => '打不开应用信息，请到「设置 → 应用」里找到 Prism';
 
   @override
   String get phoneStopFailed => '没能停止，可以点悬浮条或通知上的「停止」';
@@ -19361,13 +19361,13 @@ class L10nZh extends L10n {
   String get phoneRestrictedMenuStep => '点右上角三个点，选「允许受限制的设置」并验证锁屏密码。';
 
   @override
-  String get phoneRestrictedTryOverlay => '先在「悬浮窗」里点一次 DSH Go 开关，弹出「受限制的设置」后点「确定」——这步做完才会出现下方选项。';
+  String get phoneRestrictedTryOverlay => '先在「悬浮窗」里点一次 Prism 开关，弹出「受限制的设置」后点「确定」——这步做完才会出现下方选项。';
 
   @override
-  String get phoneRestrictedBackOverlay => '回到「悬浮窗」设置，打开 DSH Go。';
+  String get phoneRestrictedBackOverlay => '回到「悬浮窗」设置，打开 Prism。';
 
   @override
-  String get phoneRestrictedHuaweiOverlay => '华为 HarmonyOS 4 及更早版本通常无需此步，直接去「悬浮窗」开启 DSH Go 即可。';
+  String get phoneRestrictedHuaweiOverlay => '华为 HarmonyOS 4 及更早版本通常无需此步，直接去「悬浮窗」开启 Prism 即可。';
 
   @override
   String get phoneRestrictedHuaweiAccessibility => '华为 HarmonyOS 4 及更早版本通常无需此步，直接去「无障碍」开启 DSH 即可。';
@@ -19888,7 +19888,7 @@ class L10nZh extends L10n {
   String get phoneControlEnabledPending => '已开启，引擎启动后生效';
 
   @override
-  String get phoneReturnAfterDone => '完成后返回 DSH Go';
+  String get phoneReturnAfterDone => '完成后返回 Prism';
 
   @override
   String get phoneReturnAfterDoneHint => '收起悬浮条，回到对话看结果';
@@ -20463,13 +20463,13 @@ class L10nZh extends L10n {
   String get phoneBackgroundGuideSubtitle => '让确认卡和任务结果及时出现';
 
   @override
-  String get phoneBackgroundGuideBody => '需要确认时会弹出 DSH Go 卡片；卡片不可用则发通知或切回 App。\n\n请在系统设置里允许手机操控通知与弹出提醒。';
+  String get phoneBackgroundGuideBody => '需要确认时会弹出 Prism 卡片；卡片不可用则发通知或切回 App。\n\n请在系统设置里允许手机操控通知与弹出提醒。';
 
   @override
   String get phoneBackgroundOemHint => '建议在系统权限页开启「后台弹出界面」（如有，名称因机型而异），可让任务结束后更顺畅地自动返回。';
 
   @override
-  String get phoneBackgroundReturnHint => '若任务结束没自动切回，点通知「任务完成 · 查看结果」即可；若系统屏蔽了通知或后台弹出，需手动切回 DSH Go。';
+  String get phoneBackgroundReturnHint => '若任务结束没自动切回，点通知「任务完成 · 查看结果」即可；若系统屏蔽了通知或后台弹出，需手动切回 Prism。';
 
   @override
   String get phoneBackgroundGotIt => '知道了';
@@ -20481,7 +20481,7 @@ class L10nZh extends L10n {
   String get phoneBackgroundNotificationBlocked => '请允许手机操控通知的弹出提醒';
 
   @override
-  String get phonePrivilegedUpgrade => '当前版本暂不支持该特权通道，请更新 DSH Go。';
+  String get phonePrivilegedUpgrade => '当前版本暂不支持该特权通道，请更新 Prism。';
 
   @override
   String get phonePrivilegedSui => 'Sui';
@@ -20514,11 +20514,11 @@ class L10nZh extends L10n {
   String get phonePrivilegedSuggested => '建议';
 
   @override
-  String get phonePrivilegedRootRiskTitle => '给 DSH Go root 权限？';
+  String get phonePrivilegedRootRiskTitle => '给 Prism root 权限？';
 
   @override
   String get phonePrivilegedRootRiskBody =>
-      'Magisk、KernelSU 或 APatch 将弹出授权。允许后，DSH Go 以 root 运行后台服务。\n\n仅开启「保持 root 通道」时，断开或重启后才自动重新申请。';
+      'Magisk、KernelSU 或 APatch 将弹出授权。允许后，Prism 以 root 运行后台服务。\n\n仅开启「保持 root 通道」时，断开或重启后才自动重新申请。';
 
   @override
   String phoneKeepTitle(String mode) {
@@ -20533,13 +20533,13 @@ class L10nZh extends L10n {
   }
 
   @override
-  String get phoneKeepRootDescription => '断开、重开 App 或重启手机后，DSH Go 会自己再向 root 管理器申请；给不给仍由管理器决定。';
+  String get phoneKeepRootDescription => '断开、重开 App 或重启手机后，Prism 会自己再向 root 管理器申请；给不给仍由管理器决定。';
 
   @override
-  String get phoneKeepSharedDescription => '断开、重开 App 或重启手机后，DSH Go 用已有的授权自己连回去，不会替你申请授权。';
+  String get phoneKeepSharedDescription => '断开、重开 App 或重启手机后，Prism 用已有的授权自己连回去，不会替你申请授权。';
 
   @override
-  String get phoneKeepAdbDescription => '断开、重开 App 或重启手机后，DSH Go 用已有的配对在 Wi‑Fi 下自己连回去；有「自动恢复无障碍」的权限时，还会试着打开一次无线调试。';
+  String get phoneKeepAdbDescription => '断开、重开 App 或重启手机后，Prism 用已有的配对在 Wi‑Fi 下自己连回去；有「自动恢复无障碍」的权限时，还会试着打开一次无线调试。';
 
   @override
   String get phoneKeepRestoring => '正在重新连接';
@@ -21058,7 +21058,7 @@ class L10nZh extends L10n {
   String get phoneModeAutoNoteTitle => '这些仍由你来操作';
 
   @override
-  String get phoneModeAutoNote => '系统设置和权限页面、密码和验证码、DSH Go 自身仍由你来操作；银行、支付类 App 默认不碰，可在设置里调整。';
+  String get phoneModeAutoNote => '系统设置和权限页面、密码和验证码、Prism 自身仍由你来操作；银行、支付类 App 默认不碰，可在设置里调整。';
 
   @override
   String get phoneModeAutoUnlockNote => '如需让 AI 操作系统设置、密码等，可在 设置 › 手机操控 › 解除限制 中开启。';
@@ -21076,7 +21076,7 @@ class L10nZh extends L10n {
   String get phoneYoursSecrets => '密码和验证码';
 
   @override
-  String get phoneYoursOwnApp => 'DSH Go 自身';
+  String get phoneYoursOwnApp => 'Prism 自身';
 
   @override
   String get phoneYoursDenyList => '应用名单里「不碰」的 App，默认含银行、支付类';
@@ -21100,10 +21100,10 @@ class L10nZh extends L10n {
   String get phoneUnlockSecretsHint => '填写密码、验证码和支付密码';
 
   @override
-  String get phoneUnlockOwnApp => 'DSH Go 自身';
+  String get phoneUnlockOwnApp => 'Prism 自身';
 
   @override
-  String get phoneUnlockOwnAppHint => '读取和打开 DSH Go 的界面';
+  String get phoneUnlockOwnAppHint => '读取和打开 Prism 的界面';
 
   @override
   String get phoneUnlockBusy => '任务进行中，结束后才能开启';
@@ -21136,7 +21136,7 @@ class L10nZh extends L10n {
   String get phoneUnlockConfirmSecretsTitle => '允许 AI 填写密码和验证码？';
 
   @override
-  String get phoneUnlockConfirmOwnAppTitle => '允许 AI 读取 DSH Go 自身？';
+  String get phoneUnlockConfirmOwnAppTitle => '允许 AI 读取 Prism 自身？';
 
   @override
   String get phoneUnlockCanTitle => '开启后，AI 可以';
@@ -21178,10 +21178,10 @@ class L10nZh extends L10n {
   String get phoneUnlockSecretsRisk2 => '可能完成你并不想要的付款或转账';
 
   @override
-  String get phoneUnlockOwnAppCan1 => '打开 DSH Go 的页面；点按和输入仍然不允许';
+  String get phoneUnlockOwnAppCan1 => '打开 Prism 的页面；点按和输入仍然不允许';
 
   @override
-  String get phoneUnlockOwnAppCan2 => '读取 DSH Go 界面上的对话和设置';
+  String get phoneUnlockOwnAppCan2 => '读取 Prism 界面上的对话和设置';
 
   @override
   String get phoneUnlockOwnAppRisk1 => '这些界面里的文字可能夹带误导 AI 的指令';
@@ -21196,7 +21196,7 @@ class L10nZh extends L10n {
   String get phoneUnlockDisclaimer2 => 'AI 可能被网页、消息或文件中的内容误导。';
 
   @override
-  String get phoneUnlockDisclaimer3 => '由此造成的账号、资金、数据或设备损失由你自行承担，DSH Go 及其开发者不承担责任。';
+  String get phoneUnlockDisclaimer3 => '由此造成的账号、资金、数据或设备损失由你自行承担，Prism 及其开发者不承担责任。';
 
   @override
   String get phoneUnlockDisclaimer4 => '建议只在需要时临时开启，用完关闭。';
@@ -21715,7 +21715,7 @@ class L10nZh extends L10n {
   String get pluginsFileWriteFailed => '没能写入文件';
 
   @override
-  String get pluginsProfileTitle => 'DSH Go 配置';
+  String get pluginsProfileTitle => 'Prism 配置';
 
   @override
   String get pluginsGistTokenInvalid => 'GitHub 令牌无效或没有 Gist 权限';
@@ -22299,7 +22299,7 @@ class L10nZh extends L10n {
   String get pluginsNotifications => '通知';
 
   @override
-  String get pluginsNotificationSettingsFailed => '打不开系统设置，请前往「设置 › 应用 › DSH Go › 通知」开启';
+  String get pluginsNotificationSettingsFailed => '打不开系统设置，请前往「设置 › 应用 › Prism › 通知」开启';
 
   @override
   String get pluginsSystemNotificationsOff => '系统通知已关闭';
@@ -22583,7 +22583,7 @@ class L10nZh extends L10n {
   String get pluginsShareOpenFailed => '没能打开这个分享码';
 
   @override
-  String get pluginsPluginShareTitle => 'DSH Go 插件';
+  String get pluginsPluginShareTitle => 'Prism 插件';
 
   @override
   String get pluginsShareSheetOpenFailed => '没能打开分享';
@@ -22956,7 +22956,7 @@ class L10nZh extends L10n {
 
   @override
   String plugslotsIssueNeedsApp(String version) {
-    return '需要 DSH Go $version 或更新版本';
+    return '需要 Prism $version 或更新版本';
   }
 
   @override
@@ -23623,7 +23623,7 @@ class L10nZh extends L10n {
   String get remoteErrHostNotOwned => '主机不在你的 DSH Remote 账号下';
 
   @override
-  String get remoteErrUpdateNeeded => '版本不匹配，请更新 DSH Go 和主机上的远程插件';
+  String get remoteErrUpdateNeeded => '版本不匹配，请更新 Prism 和主机上的远程插件';
 
   @override
   String get remoteErrVersionIncompatible => '主机上的 DSH 或远程插件需要更新';
@@ -25358,7 +25358,7 @@ class L10nZh extends L10n {
   String get remotePairNeedsDeepSeek => '先登录 DeepSeek 账号';
 
   @override
-  String get remotePairNeedsDeepSeekBody => '请先在 DSH Go 登录 DeepSeek 账号。\n\n配对只附带账号 ID 来标记这台手机，不传密码、Cookie 或 Token。';
+  String get remotePairNeedsDeepSeekBody => '请先在 Prism 登录 DeepSeek 账号。\n\n配对只附带账号 ID 来标记这台手机，不传密码、Cookie 或 Token。';
 
   @override
   String get remotePairScanHint => '对准电脑 Remote 插件上的配对二维码';
@@ -25462,7 +25462,7 @@ class L10nZh extends L10n {
   String get remotePairScanAgain => '重新扫码';
 
   @override
-  String get remotePairErrInvalidCode => '这不是 DSH Go 的配对二维码';
+  String get remotePairErrInvalidCode => '这不是 Prism 的配对二维码';
 
   @override
   String get remotePairErrOtherServer => '这个二维码来自另一个 Remote 服务器';
@@ -25614,7 +25614,7 @@ class L10nZh extends L10n {
   String get riskPetOverlayTitle => '显示在其他应用上层？';
 
   @override
-  String get riskPetOverlayBody => '在系统设置给 DSH Go 开「显示在其他应用上层」，宠物就能跨 App 出现。';
+  String get riskPetOverlayBody => '在系统设置给 Prism 开「显示在其他应用上层」，宠物就能跨 App 出现。';
 
   @override
   String get riskPetOverlayAction => '去设置';
@@ -25630,19 +25630,19 @@ class L10nZh extends L10n {
 
   @override
   String askAiAboutApp(String question) {
-    return '关于 DSH Go App：$question';
+    return '关于 Prism App：$question';
   }
 
   @override
   String askAiWithGuide(String question) {
-    return '关于 DSH Go App：$question\n请按附件里的使用说明回答。';
+    return '关于 Prism App：$question\n请按附件里的使用说明回答。';
   }
 
   @override
-  String get askAiNoGuide => '这台主机没有 DSH Go 使用说明，回答可能不准确';
+  String get askAiNoGuide => '这台主机没有 Prism 使用说明，回答可能不准确';
 
   @override
-  String get askAiQuestionOverview => 'DSH Go 能做什么？我该从哪里开始？';
+  String get askAiQuestionOverview => 'Prism 能做什么？我该从哪里开始？';
 
   @override
   String get askAiQuestionPhoneControl => '手机操控是怎么工作的？有什么风险？';
@@ -25730,7 +25730,7 @@ class L10nZh extends L10n {
   String get searchKwTheme => '外观,配色,颜色,主题色,强调色,图标';
 
   @override
-  String get searchKwPets => '宠物,小鲸,桌宠,悬浮,鲸鱼';
+  String get searchKwPets => '宠物,小棱镜,桌宠,悬浮,棱镜';
 
   @override
   String get searchKwPerformance => '省电,流畅,卡顿,发热,轻量,完整';
@@ -26083,7 +26083,7 @@ class L10nZh extends L10n {
   String get searchNeedsSlimShown => '已在精简模式里收起';
 
   @override
-  String get searchKwSlimMode => '精简,简洁,收起,隐藏,功能太多,臃肿,伙伴,小屋,酒馆,桌宠,宠物,鲸屿,社区,论坛';
+  String get searchKwSlimMode => '精简,简洁,收起,隐藏,功能太多,臃肿,伙伴,小屋,酒馆,桌宠,宠物,棱镜庭院,社区,论坛';
 
   @override
   String get searchKwAgents => 'Agent,Claude,Codex,Antigravity,agy,外部 Agent,登录 Agent,权限模式,跳过权限';
@@ -26523,7 +26523,7 @@ class L10nZh extends L10n {
   String get shellOfficialChannelsTitle => '认准官方下载渠道';
 
   @override
-  String get shellOfficialChannelsMessage => '近期出现冒充 DSH Go 的盗版网站和改版安装包，存在投毒风险。请仅通过下方唯一官方渠道下载，切勿从第三方获取。';
+  String get shellOfficialChannelsMessage => '近期出现冒充 Prism 的盗版网站和改版安装包，存在投毒风险。请仅通过下方唯一官方渠道下载，切勿从第三方获取。';
 
   @override
   String get shellOfficialDownloadSection => '唯一官方下载渠道';
@@ -26549,7 +26549,7 @@ class L10nZh extends L10n {
   String get shellUsageTermsTitle => '开源许可与使用';
 
   @override
-  String get shellUsageTermsBody => 'DSH Go 是基于 DeepSeek Harness 的非官方开源应用（AGPL-3.0）。你所选的模型、远程主机和插件适用各自条款。';
+  String get shellUsageTermsBody => 'Prism 是基于 DeepSeek Harness 的非官方开源应用（AGPL-3.0）。你所选的模型、远程主机和插件适用各自条款。';
 
   @override
   String get shellUsageDisclaimerTitle => '风险提示与免责声明';
@@ -26911,7 +26911,7 @@ class L10nZh extends L10n {
   String get shellHideActivityStrip => '活动条';
 
   @override
-  String get shellHideWhaleTail => '鲸尾';
+  String get shellHideWhaleTail => '棱镜尾';
 
   @override
   String get shellHideTodoPill => '待办条';
@@ -27218,7 +27218,7 @@ class L10nZh extends L10n {
 
   @override
   String shellSkillInstallPrompt(String skill) {
-    return '请在这台主机上安装 DSH Go 的界面技能 $skill：';
+    return '请在这台主机上安装 Prism 的界面技能 $skill：';
   }
 
   @override
@@ -27451,7 +27451,7 @@ class L10nZh extends L10n {
   String get slimPets => '桌宠';
 
   @override
-  String get slimWhaleIsland => '鲸屿卡片';
+  String get slimWhaleIsland => '棱镜庭院卡片';
 
   @override
   String get slimCompanionDetail => '陪你聊天、会记得你的她';
@@ -27472,7 +27472,7 @@ class L10nZh extends L10n {
   String get slimStepTitle => '要精简一点吗？';
 
   @override
-  String get slimStepMessage => 'DSH Go 能做的事不少，用不上的可以先收起来，随时能在 设置 › 界面 里改。';
+  String get slimStepMessage => 'Prism 能做的事不少，用不上的可以先收起来，随时能在 设置 › 界面 里改。';
 
   @override
   String get slimStepFull => '完整';
@@ -27633,7 +27633,7 @@ class L10nZh extends L10n {
   String get porchPostcardTranscriptHide => '收起对话';
 
   @override
-  String get porchPostcardIsland => '逛逛 TA 的鲸屿';
+  String get porchPostcardIsland => '逛逛 TA 的棱镜庭院';
 
   @override
   String get porchPostcardKeep => '收进手账本';
@@ -27645,7 +27645,7 @@ class L10nZh extends L10n {
   String get porchPostcardReturn => '派她回访';
 
   @override
-  String get porchPostmarkTown => '鲸屿邮局';
+  String get porchPostmarkTown => '棱镜庭院邮局';
 
   @override
   String get porchNeighbors => '邻居';
@@ -27907,7 +27907,7 @@ class L10nZh extends L10n {
   }
 
   @override
-  String get porchPairWaitingBody => '对方打开 DSH Go 就会回应，结成了会出现在邻居里';
+  String get porchPairWaitingBody => '对方打开 Prism 就会回应，结成了会出现在邻居里';
 
   @override
   String get porchPairRefused => '没结成';
@@ -28310,9 +28310,9 @@ class L10nZh extends L10n {
     String _temp0 = intl.Intl.pluralLogic(
       hours,
       locale: localeName,
-      other: '本鱼已经在 DSH Go 里陪你 $hours 个小时啦⁠~',
-      one: '本鱼已经在 DSH Go 里陪你一个小时啦⁠~',
-      zero: '本鱼已经在 DSH Go 里陪你半个小时啦⁠~',
+      other: '本鱼已经在 Prism 里陪你 $hours 个小时啦⁠~',
+      one: '本鱼已经在 Prism 里陪你一个小时啦⁠~',
+      zero: '本鱼已经在 Prism 里陪你半个小时啦⁠~',
     );
     return '$_temp0';
   }
@@ -28324,19 +28324,19 @@ class L10nZh extends L10n {
   String get starPromptPlea => '拜托你啦~ 这真的很重要！！';
 
   @override
-  String get starPromptBody2 => '看来你挺喜欢这里嘛！点个 Star 只要几秒钟，却能让更多人发现 DSH Go，本鱼也会更有干劲！';
+  String get starPromptBody2 => '看来你挺喜欢这里嘛！点个 Star 只要几秒钟，却能让更多人发现 Prism，本鱼也会更有干劲！';
 
   @override
   String get starPromptPlea2 => '就差你这一颗星星啦~';
 
   @override
-  String get starPromptBody3 => 'DSH Go 不收费、没有广告，全靠大家的 Star 让更多人看到。如果它帮到了你，就送本鱼一颗星星吧！';
+  String get starPromptBody3 => 'Prism 不收费、没有广告，全靠大家的 Star 让更多人看到。如果它帮到了你，就送本鱼一颗星星吧！';
 
   @override
   String get starPromptPlea3 => '本鱼眼巴巴地等着呢~';
 
   @override
-  String get starPromptBody4 => '这么久了，本鱼一直都在。如果 DSH Go 已经成了你每天都会打开的 App，点个 Star 就是给作者最好的回礼。';
+  String get starPromptBody4 => '这么久了，本鱼一直都在。如果 Prism 已经成了你每天都会打开的 App，点个 Star 就是给作者最好的回礼。';
 
   @override
   String get starPromptPlea4 => '求求你啦，就点一下下~';
@@ -28357,13 +28357,13 @@ class L10nZh extends L10n {
   String get starPromptLater => '下次再说';
 
   @override
-  String get starSettingsTitle => '给 DSH Go 点个 star';
+  String get starSettingsTitle => '给 Prism 点个 star';
 
   @override
-  String get starMonthTitle => 'DSH Go 满月啦⁠~';
+  String get starMonthTitle => 'Prism 满月啦⁠~';
 
   @override
-  String get starMonthBody => '公测一个月，DSH Go 发了 20 多个版本、加了超多新功能，而且一直免费开源。Star 越多，就有越多人能发现它——满月这天，能不能点一颗支持一下？';
+  String get starMonthBody => '公测一个月，Prism 发了 20 多个版本、加了超多新功能，而且一直免费开源。Star 越多，就有越多人能发现它——满月这天，能不能点一颗支持一下？';
 
   @override
   String get starMonthPlea => '已经有 3.5 万多位朋友点亮了星星，就差你这一颗啦⁠~ 一起助力 AI 普惠的梦想！';
@@ -28395,7 +28395,7 @@ class L10nZh extends L10n {
   String get phoneStartupPortNotReady => '已收到启动标记，但本机端口未就绪，请查看日志。';
 
   @override
-  String get stateDiagnosticsSubject => 'DSH Go 诊断包';
+  String get stateDiagnosticsSubject => 'Prism 诊断包';
 
   @override
   String get stateStoragePermission => '没有存储权限，存不进「下载」';
@@ -29667,7 +29667,7 @@ class L10nZh extends L10n {
   String get systemActionsWaitingEngine => '已开启，等本机引擎启动';
 
   @override
-  String get systemActionsOffScreen => '已开启，回到 DSH Go 才能用';
+  String get systemActionsOffScreen => '已开启，回到 Prism 才能用';
 
   @override
   String get systemActionsConnecting => '正在连接';
@@ -29688,10 +29688,10 @@ class L10nZh extends L10n {
   String get systemActionsRemoteHint => '系统操作只在本机引擎的对话里有效';
 
   @override
-  String get systemActionsOnScreenTitle => '只在 DSH Go 在屏幕上时有效';
+  String get systemActionsOnScreenTitle => '只在 Prism 在屏幕上时有效';
 
   @override
-  String get systemActionsOnScreenBody => '系统限制后台执行这些操作。AI 打开别的应用后，需等你切回 DSH Go 才能继续。';
+  String get systemActionsOnScreenBody => '系统限制后台执行这些操作。AI 打开别的应用后，需等你切回 Prism 才能继续。';
 
   @override
   String get systemActionsCanTitle => '能做的';
@@ -29793,7 +29793,7 @@ class L10nZh extends L10n {
   String get systemActionsDisclosureWhenTitle => '什么时候做';
 
   @override
-  String get systemActionsDisclosureWhenBody => '仅在对话需要且 DSH Go 位于前台时执行。默认每次询问，「完全权限」对话除外。';
+  String get systemActionsDisclosureWhenBody => '仅在对话需要且 Prism 位于前台时执行。默认每次询问，「完全权限」对话除外。';
 
   @override
   String get systemActionsDisclosureWhoTitle => '发给谁';
@@ -29817,7 +29817,7 @@ class L10nZh extends L10n {
   String get systemActionsHandoffTitle => '轮到你来操作';
 
   @override
-  String get systemActionsHandoffNote => '处理完切回 DSH Go 点「继续」。「继续」仅代表你已确认，AI 看不到其他应用里的操作。';
+  String get systemActionsHandoffNote => '处理完切回 Prism 点「继续」。「继续」仅代表你已确认，AI 看不到其他应用里的操作。';
 
   @override
   String get systemActionsHandoffFailed => '操作未生效，如果提示还在请再点一次';
@@ -29844,7 +29844,7 @@ class L10nZh extends L10n {
   String get systemActionsResultUnsupported => '鸿蒙版不支持这个动作，没有执行。';
 
   @override
-  String get systemActionsResultOffScreen => 'DSH Go 不在屏幕上，没有执行。';
+  String get systemActionsResultOffScreen => 'Prism 不在屏幕上，没有执行。';
 
   @override
   String get systemActionsResultUnavailable => '系统操作未开或暂连不上，未执行。请到「设置 → 系统操作」查看。';
@@ -30948,7 +30948,7 @@ class L10nZh extends L10n {
   }
 
   @override
-  String get tavernStorybookMadeWith => '用 DSH Go 酒馆写成';
+  String get tavernStorybookMadeWith => '用 Prism 酒馆写成';
 
   @override
   String get tavernStorybookContents => '目录';
@@ -33801,7 +33801,7 @@ class L10nZh extends L10n {
   String get updateSettingsOpenFailed => '没能打开系统设置';
 
   @override
-  String get updateSettingsOpenFailedMessage => '到「设置 → 应用 → DSH Go」里允许「安装未知应用」，再回来安装。';
+  String get updateSettingsOpenFailedMessage => '到「设置 → 应用 → Prism」里允许「安装未知应用」，再回来安装。';
 
   @override
   String get updateInstallCancelled => '已取消安装';
@@ -33882,7 +33882,7 @@ class L10nZh extends L10n {
   String get updateNoReleaseNotes => '这个版本没有写更新说明。';
 
   @override
-  String get updateInstallKeepsData => '安装时 DSH Go 会退出，对话和设置都会保留';
+  String get updateInstallKeepsData => '安装时 Prism 会退出，对话和设置都会保留';
 
   @override
   String get updateNoCompatiblePackage => '没有适合本机的安装包';
@@ -33917,7 +33917,7 @@ class L10nZh extends L10n {
   String get updateReadyToInstall => '校验通过，可以安装了。';
 
   @override
-  String get updateAllowInstall => '允许 DSH Go 安装应用';
+  String get updateAllowInstall => '允许 Prism 安装应用';
 
   @override
   String get updateAllowInstallMessage => '在系统设置里打开「安装未知应用」，回来后自动继续。';
@@ -33999,7 +33999,7 @@ class L10nZh extends L10n {
   String get usageStatsTitle => '发送匿名使用统计';
 
   @override
-  String get usageStatsSection => '改进 DSH Go';
+  String get usageStatsSection => '改进 Prism';
 
   @override
   String get usageStatsFooter => '仅统计功能次数、token 用量和设备/版本信息，不含对话、角色卡、文件和账号。不影响 Google ML Kit SDK 的统计。';
@@ -34008,7 +34008,7 @@ class L10nZh extends L10n {
   String get usageNoticeBody => '不含对话和个人信息，可随时关闭';
 
   @override
-  String get usageUpgradeNotice => '新增匿名使用统计，帮我们把 DSH Go 做得更好。\n不含对话和个人信息。';
+  String get usageUpgradeNotice => '新增匿名使用统计，帮我们把 Prism 做得更好。\n不含对话和个人信息。';
 
   @override
   String get usageV4Welcome => '按日汇总功能与模型用量，不含对话，可随时关闭。';
@@ -34699,7 +34699,7 @@ class L10nZh extends L10n {
   String get viewTipKeyboard => '接了键盘：Ctrl+Enter 发送，连按两次 Esc 停止';
 
   @override
-  String get viewTipShareIn => '从别的 App 分享文字或图片给 DSH Go，直接开新对话';
+  String get viewTipShareIn => '从别的 App 分享文字或图片给 Prism，直接开新对话';
 
   @override
   String get viewTipShareSelect => '分享对话时长按再滑动，可以一次选中多条消息';
@@ -34936,7 +34936,7 @@ class L10nZh extends L10n {
 
   @override
   String viewContinueHeader(String value) {
-    return '> 分享的 DSH Go 对话 · $value\n';
+    return '> 分享的 Prism 对话 · $value\n';
   }
 
   @override
@@ -34990,7 +34990,7 @@ class L10nZh extends L10n {
 
   @override
   String viewShareLinkText(String first, String second) {
-    return '「$first」· DSH Go 对话\n$second';
+    return '「$first」· Prism 对话\n$second';
   }
 
   @override
@@ -35007,7 +35007,7 @@ class L10nZh extends L10n {
   }
 
   @override
-  String get viewShareFileHint => '在 DSH Go 里回放、接着聊';
+  String get viewShareFileHint => '在 Prism 里回放、接着聊';
 
   @override
   String get viewShareWebHint => '任何浏览器都能打开，不用联网';
@@ -36171,7 +36171,7 @@ class L10nZh extends L10n {
   String get visitMilestoneFirst => '第一个泡泡，欢迎来海边';
 
   @override
-  String get visitMilestone3 => '连续 3 天，鲸鱼记住你了';
+  String get visitMilestone3 => '连续 3 天，棱镜记住你了';
 
   @override
   String get visitMilestone7 => '整整一周，海边多了张熟面孔';
@@ -36918,7 +36918,7 @@ class L10nZh extends L10n {
 
   @override
   String workshopMinApp(String version) {
-    return '需要 DSH Go $version 或更新的版本。';
+    return '需要 Prism $version 或更新的版本。';
   }
 
   @override

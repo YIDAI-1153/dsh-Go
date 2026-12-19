@@ -8,7 +8,7 @@
   "searchNeedsWorkshop": "このビルドにはワークショップが含まれていません",
   "searchNeedsChat": "チャットを開いている時に利用可能",
   "searchKwTheme": "外観,配色,カラー,テーマカラー,アクセントカラー,アイコン",
-  "searchKwPets": "ペット,クジラ,デスクトップペット,オーバーレイ",
+  "searchKwPets": "ペット,プリズム,デスクトップペット,オーバーレイ",
   "searchKwPerformance": "省電力,滑らか,重い,発熱,軽量,フル,速度",
   "searchKwVoice": "音声認識,マイク,ディクテーション,音声入力,読み上げ,音声通話,通話,TTS,音声",
   "searchKwVoiceReading": "読み上げ,読み上げ音声,TTS,声色,Stella,Tide,音声",
@@ -125,7 +125,7 @@
   "searchKwUsageStats": "統計,利用統計,匿名,プライバシー,データ,改善,テレメトリ,分析",
   "searchKwQuickPanel": "左スワイプ,クイックアクセス,ジェスチャー,スワイプ,ショートカット,よく使う入口",
   "searchNeedsSlimShown": "シンプルモードで非表示になっています",
-  "searchKwSlimMode": "シンプル,簡潔,非表示,機能が多い,コンパニオン,ルーム,タバーン,デスクトップペット,クジラ島,コミュニティ,フォーラム",
+  "searchKwSlimMode": "シンプル,簡潔,非表示,機能が多い,コンパニオン,ルーム,タバーン,デスクトップペット,プリズム庭園,コミュニティ,フォーラム",
   "searchKwAgents": "エージェント,Claude,Codex,Antigravity,agy,外部エージェント,エージェントログイン,権限モード",
   "searchKwAgentChannels": "カスタムチャンネル,サードパーティチャンネル,リレー,APIキー,公式ログイン,OAuth,ローカルゲートウェイ,チャンネル切替"
 }
